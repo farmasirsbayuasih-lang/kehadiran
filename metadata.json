@@ -1,0 +1,6 @@
+{
+  "name": "Daftar Hadir Rapat Farmasi — RSUD Bayu Asih",
+  "description": "Aplikasi daftar hadir rapat Instalasi Farmasi RSUD Bayu Asih dengan tanda tangan digital serta ekspor otomatis ke PDF, Excel, dan Word ber-KOP resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
